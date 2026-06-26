@@ -2,6 +2,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import Counter from './Counter'
+import TodoList from './TodoList'
 import './App.css'
 
 function App() {
@@ -14,10 +15,11 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>Counter App</h1>
-          <p>Increment, decrement, or reset. Bounded between -10 and 10.</p>
+          <h1>React App</h1>
+          <p>Counter and Todo List demo.</p>
         </div>
         <Counter />
+        <TodoList />
       </section>
 
       <div className="ticks"></div>
