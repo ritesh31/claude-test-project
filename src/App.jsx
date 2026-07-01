@@ -16,6 +16,7 @@ function App() {
         <div>
           <h1>Counter App</h1>
           <p>Increment, decrement, or reset. Bounded between -10 and 10.</p>
+          <p>Ritesh31 user title</p>
         </div>
         <Counter />
       </section>
